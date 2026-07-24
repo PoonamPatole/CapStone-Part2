@@ -1,4 +1,7 @@
 .... IPL Match Prediction - Predictive Modeling Pipeline
+Dataset
+Dataset Used:
+matches_cleaned.csv
 
 This Part builds a Machine Learning Model to predict the winning team of an IPL Match.
 1. Business question.. Can we predict the winner of IPL MAtch using matches.csv
@@ -45,3 +48,20 @@ This Part builds a Machine Learning Model to predict the winning team of an IPL 
     pandas
     scikit-learn
     imbalanced-learn
+
+How to Run:...........
+
+Install the required libraries:
+
+pip install -r requirements.txt
+
+Run the predictive modeling script:
+
+python predictive_model.py
+
+The script will:
+Load the cleaned IPL dataset
+Preprocess the data
+Train multiple machine learning models
+Evaluate model performance
+Display confusion matrices and evaluation metrics
